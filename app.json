@@ -1,0 +1,38 @@
+{
+  "id": "23492ff2-553d-4f5a-982e-b21a98e3f4a0",
+  "name": "DataMigration",
+  "publisher": "DeadAntCorp",
+  "version": "29.0.0.1",
+  "brief": "",
+  "description": "",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "https://larsamadsen.github.io/DataMigration/en-US/",
+  "contextSensitiveHelpUrl": "https://larsamadsen.github.io/DataMigration/{0}/",
+  "supportedLocales": [
+    "en-US",
+    "da-DK"
+  ],
+  "url": "",
+  "logo": "res/logo/DataMigration.jpg",
+  "dependencies": [],
+  "screenshots": [
+  ],
+  "platform": "1.0.0.0",
+  "application": "29.0.0.0",
+  "idRanges": [
+    {
+      "from": 50100,
+      "to": 50149
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "18.0",
+  "features": [
+    "NoImplicitWith", "TranslationFile"
+    ]
+}

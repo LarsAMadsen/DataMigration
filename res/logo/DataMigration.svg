@@ -1,0 +1,29 @@
+<svg width="256" height="256" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+  <!-- Baggrund med afrundede hjørner -->
+  <rect width="256" height="256" rx="48" fill="#008080"/>
+  
+  <!-- Subtil gradient effekt -->
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#009E9E"/>
+      <stop offset="100%" stop-color="#005A5A"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="48" fill="url(#bgGrad)"/>
+
+  <!-- Venstre Tenant (Kilde) -->
+  <rect x="44" y="68" width="64" height="64" rx="12" fill="#FFFFFF" opacity="0.9"/>
+  <circle cx="76" cy="100" r="14" fill="#008080"/>
+
+  <!-- Højre Tenant (Destination) -->
+  <rect x="148" y="124" width="64" height="64" rx="12" fill="#FFFFFF"/>
+  <circle cx="180" cy="156" r="14" fill="#00B7C3"/>
+
+  <!-- Data Migration Pile (Fra venstre mod højre) -->
+  <path d="M 118 92 L 165 92 L 165 112" stroke="#50E6FF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <polygon points="165,118 155,104 175,104" fill="#50E6FF"/>
+
+  <!-- Retur / Synkroniseringspil (Fra højre mod venstre) -->
+  <path d="M 138 164 L 91 164 L 91 144" stroke="#A6F4FF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="10,6"/>
+  <polygon points="91,138 82,150 100,150" fill="#A6F4FF"/>
+</svg>
